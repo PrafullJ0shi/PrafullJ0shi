@@ -38,4 +38,4 @@ A local-first expense ledger for Kiroween 2026: drop receipt text or a UPI SMS, 
 
 ## Links
 
-[YouTube](https://www.youtube.com/@prafulljoshidev) · [Devpost](https://devpost.com/prafulljoshi92) · [Upwork](https://www.upwork.com/freelancers/~01b42dc630a048c191), or open an issue on any project.
+[Hackathon log](https://prafullj0shi.github.io/hackathon-log/) · [YouTube](https://www.youtube.com/@prafulljoshidev) · [Devpost](https://devpost.com/prafulljoshi92) · [Upwork](https://www.upwork.com/freelancers/~01b42dc630a048c191), or open an issue on any project.
