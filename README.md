@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/paradotsol"><img alt="X, @paradotsol" src="https://img.shields.io/badge/X-@paradotsol-C45C26?labelColor=4A453C&style=flat-square"></a>
   <a href="https://www.youtube.com/@prafulljoshidev"><img alt="YouTube channel" src="https://img.shields.io/badge/YouTube-channel-C45C26?labelColor=4A453C&style=flat-square"></a>
   <a href="https://devpost.com/prafulljoshi92"><img alt="Devpost profile" src="https://img.shields.io/badge/Devpost-profile-C45C26?labelColor=4A453C&style=flat-square"></a>
   <a href="https://www.upwork.com/freelancers/~01b42dc630a048c191"><img alt="Upwork profile" src="https://img.shields.io/badge/Upwork-profile-C45C26?labelColor=4A453C&style=flat-square"></a>
@@ -47,6 +46,6 @@ Testnet unless stated. Results are in the [hackathon log](https://prafullj0shi.g
 
 ## Links
 
-[X](https://x.com/paradotsol) · [YouTube](https://www.youtube.com/@prafulljoshidev) · [Devpost](https://devpost.com/prafulljoshi92) · [Upwork](https://www.upwork.com/freelancers/~01b42dc630a048c191) · [Hackathon log](https://prafullj0shi.github.io/hackathon-log/)
+[YouTube](https://www.youtube.com/@prafulljoshidev) · [Devpost](https://devpost.com/prafulljoshi92) · [Upwork](https://www.upwork.com/freelancers/~01b42dc630a048c191) · [Hackathon log](https://prafullj0shi.github.io/hackathon-log/)
 
 To reach me, open an issue on any project.
